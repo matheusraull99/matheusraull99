@@ -7,6 +7,7 @@ Eu automatizo processos que tomam tempo e transformo dados em decisão.
 Construo robôs (RPA) em Python de ponta a ponta — da coleta à entrega — e
 venho aplicando **IA Generativa** dentro das automações.
 
+🎓 Cursando **Data Science** na FIAP
 🔭 Aberto a oportunidades em **RPA / Automação / Dados**
 🌱 Estudando: agentes de IA aplicados a automação de processos
 📍 Osasco, São Paulo — Brasil
