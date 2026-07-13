@@ -60,10 +60,11 @@ em Excel. *UiPath · RPA*
 🏅 **Santander Imersão Digital — Análise de Dados & IA** · FIAP / ALUN Business (2026) · 129h
 
 **Alura**
-- Python · Python para Dados · Estatística com Python · Praticando Excel *(2026)*
+- Python · Python para Dados · Estatística com Python *(2026)*
+- Excel: Praticando Excel · Excel Avançado para RH *(2026)* · Excel *(2025)*
 - Carreira: Engenharia de Dados *(2026)*
 - Carreira: QA — Processos e Automação de Testes *(2025)*
-- Excel · Iniciante em Programação *(2025)*
+- Iniciante em Programação *(2025)*
 
 ---
 
