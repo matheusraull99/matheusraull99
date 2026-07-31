@@ -61,6 +61,16 @@ etapa do funil e mandando o caso duvidoso para uma fila de revisão humana.
 
 ### Repositórios Bitrix24
 
+🔍 **[bitrix24-portal-audit](https://github.com/matheusraull99/bitrix24-portal-audit)**
+Linter de portal: 14 regras sobre campos personalizados que ninguém preenche,
+funil sem etapa de fechamento (o que zera a conversão em todo relatório),
+handlers concorrendo no mesmo evento e escopo de webhook excedente. Somente
+leitura, com portão de CI. *Python · governança*
+
+📐 **[bitrix24-config-as-code](https://github.com/matheusraull99/bitrix24-config-as-code)**
+Funis, etapas e campos em YAML versionado, com `plan` antes de escrever, `apply`
+sob aprovação, detecção de drift e overlay para promover dev → produção. *Python · IaC*
+
 🧰 **[bitrix24-python-sdk](https://github.com/matheusraull99/bitrix24-python-sdk)**
 SDK Python para a API REST: batch de 50 comandos, paginação `start=-1`, rate limit
 com retry e CLI — com portal mock para testar offline. *Python · REST*
